@@ -1,0 +1,108 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Responsive Web Design Showcase</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!-- Navigation Bar -->
+  <header class="header">
+    <div class="container nav-wrapper">
+      <a href="#" class="brand-logo">FlexTech</a>
+      <button class="menu-toggle" aria-label="Toggle navigation">☰</button>
+      <nav class="nav-menu">
+        <a href="#services">Services</a>
+        <a href="#showcase">Showcase</a>
+        <a href="#stats">Impact</a>
+        <a href="#contact" class="nav-cta">Get Started</a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <!-- Responsive Hero Section -->
+    <section class="hero">
+      <div class="container hero-grid">
+        <div class="hero-content">
+          <span class="badge">Responsive Design Task</span>
+          <h1>Adaptive Web Experiences Across Every Device</h1>
+          <p>Engineered with dynamic grid systems, fluid media scaling, and CSS breakpoint strategies to deliver smooth viewing across mobile, tablet, and desktop viewports.</p>
+          <div class="cta-group">
+            <a href="#showcase" class="btn btn-primary">View Showcase</a>
+            <a href="#services" class="btn btn-outline">Our Approach</a>
+          </div>
+        </div>
+        <div class="hero-media">
+          <img src="https://images.unsplash.com/photo-1507238691740-187a5b1d37b8?auto=format&fit=crop&w=800&q=80" alt="Responsive Design Display on Laptop and Mobile" class="fluid-img hero-img">
+        </div>
+      </div>
+    </section>
+
+    <!-- Services Grid (Responsive Track System) -->
+    <section id="services" class="services">
+      <div class="container">
+        <div class="section-header">
+          <h2>Core Capabilities</h2>
+          <p>Built with flexible CSS layouts that auto-adjust to viewport constraints.</p>
+        </div>
+        <div class="auto-grid">
+          <div class="service-card">
+            <div class="card-icon">📐</div>
+            <h3>Fluid Layouts</h3>
+            <p>Utilizing relative units like percentages, rems, and viewport percentages to maintain proportion across all display sizes.</p>
+          </div>
+          <div class="service-card">
+            <div class="card-icon">🖼️</div>
+            <h3>Fluid Images</h3>
+            <p>Implementing aspect-ratio rules and object-fit constraints to prevent media clipping and horizontal scrolling.</p>
+          </div>
+          <div class="service-card">
+            <div class="card-icon">📱</div>
+            <h3>Adaptive Breakpoints</h3>
+            <p>Targeting phone, tablet, and desktop viewports using targeted media queries for seamless screen adjustments.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Image Showcase Gallery -->
+    <section id="showcase" class="showcase">
+      <div class="container">
+        <div class="section-header">
+          <h2>Responsive Gallery Matrix</h2>
+          <p>Test layout reflows by resizing your browser window.</p>
+        </div>
+        <div class="gallery-grid">
+          <figure class="gallery-item">
+            <img src="https://images.unsplash.com/photo-1498050108023-c5249f4df085?auto=format&fit=crop&w=600&q=80" alt="Developer Workstation" class="fluid-img">
+            <figcaption>Workstation Setup</figcaption>
+          </figure>
+          <figure class="gallery-item">
+            <img src="https://images.unsplash.com/photo-1522542550221-31fd19575a2d?auto=format&fit=crop&w=600&q=80" alt="Wireframe Sketching" class="fluid-img">
+            <figcaption>UX Planning</figcaption>
+          </figure>
+          <figure class="gallery-item">
+            <img src="https://images.unsplash.com/photo-1551288049-bebda4e38f71?auto=format&fit=crop&w=600&q=80" alt="Analytics Dashboard" class="fluid-img">
+            <figcaption>Analytics View</figcaption>
+          </figure>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="container footer-flex">
+      <p>&copy; 2026 FlexTech. Responsive Design Implementation.</p>
+      <div class="footer-links">
+        <a href="#">Privacy</a>
+        <a href="#">Terms</a>
+        <a href="#">Github</a>
+      </div>
+    </div>
+  </footer>
+
+</body>
+</html>
